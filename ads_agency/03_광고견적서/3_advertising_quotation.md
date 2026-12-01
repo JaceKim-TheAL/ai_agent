@@ -1,10 +1,10 @@
-# 광고견적서 구성
-> GitLab에서 HTML로 작성하여 공유
+# 광고견적서 개발 - Requirements 
+> GitLab에서 HTML로 작성하여 공유 
 > - 파일이름: advertising_quotation.html
 > - 표준단가: advertising_quotation.md
 > - 출력팝억:
 
-### 광고견적서 구현 요청사항
+### 광고견적서 구현 요청사항 
 
 1. 작업환경 참조
   - GitLab에서 HTML로 코드작성

@@ -47,3 +47,14 @@
 ![광고견적서](./img/광고제안서_구성_04.png)
 
 
+---
+
+
+견적서 화면 구성
+https://github.com/JaceKim-TheAL/ai_agent/blob/main/ads_agency/03_%EA%B4%91%EA%B3%A0%EA%B2%AC%EC%A0%81%EC%84%9C/1_page_design_draft.md
+
+표준단가표 예시
+https://github.com/JaceKim-TheAL/ai_agent/blob/main/ads_agency/03_%EA%B4%91%EA%B3%A0%EA%B2%AC%EC%A0%81%EC%84%9C/2_standard_unit_price.md
+
+
+
