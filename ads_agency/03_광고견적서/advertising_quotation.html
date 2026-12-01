@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>숏폼 광고 및 홍보 콘텐츠 제작 견적서 작성</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #fff;
+      --ink: #12263a;
+      --sub: #5a6b7b;
+      --line: #d9e0e6;
+      --ac: #0f766e;
+      --soft: #e3f2f0
+    }
+
+    @media(prefers-color-scheme:dark) {
+      :root {
+        --bg: #0f1720;
+        --card: #16212c;
+        --ink: #e8eef3;
+        --sub: #9fb0be;
+        --line: #2a3948;
+        --ac: #4fd1c5;
+        --soft: #173532
+      }
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.7 "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 80px
+    }
+
+    header {
+      border-left: 6px solid var(--ac);
+      padding-left: 16px;
+      margin-bottom: 32px
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin: 0 0 6px;
+      line-height: 1.3
+    }
+
+    header p {
+      margin: 0;
+      color: var(--sub)
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 24px 26px;
+      margin-bottom: 20px
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 0 0 12px
+    }
+
+    h3 {
+      font-size: 17px;
+      margin: 20px 0 8px
+    }
+
+    p,
+    li {
+      max-width: 70ch
+    }
+
+    .tw {
+      overflow-x: auto;
+      margin: 10px 0
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14.5px
+    }
+
+    th,
+    td {
+      border-bottom: 1px solid var(--line);
+      padding: 9px 10px;
+      text-align: left;
+      vertical-align: top
+    }
+
+    th {
+      background: var(--soft)
+    }
+
+    td.n {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums
+    }
+
+    blockquote {
+      margin: 0 0 12px;
+      padding: 10px 14px;
+      background: var(--soft);
+      border-radius: 6px;
+      color: var(--sub);
+      font-size: 14px
+    }
+
+    input[type=number] {
+      width: 64px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--bg);
+      color: var(--ink)
+    }
+
+    .tot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: var(--ac);
+      color: #fff;
+      border-radius: 6px;
+      font-weight: 700
+    }
+
+    .tot span:last-child {
+      font-size: 22px
+    }
+
+    .st {
+      font-size: 13px;
+      color: var(--sub);
+      margin-top: 10px
+    }
+
+    button,
+    label.b {
+      font: inherit;
+      font-size: 14px;
+      padding: 6px 12px;
+      border: 1px solid var(--ac);
+      background: none;
+      color: var(--ac);
+      border-radius: 4px;
+      cursor: pointer
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--ac);
+      outline-offset: 2px
+    }
+
+    @media print {
+      body {
+        background: #fff
+      }
+
+      section {
+        break-inside: avoid
+      }
+
+      .noprint {
+        display: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>숏폼 광고 및 홍보 콘텐츠 제작 제안서</h1>
+      <p>
+        제안 대상: [광고주명] ·
+        제안사: [회사명] ·
+        제안일: <input type="date" id="selectedDate" name="date" aria-label="날짜 선택">
+        <button type="button" id="dateButton">날짜</button>
+
+        <script>
+          const dateButton = document.getElementById('dateButton');
+          const selectedDate = document.getElementById('selectedDate');
+
+          dateButton.addEventListener('click', () => {
+            if (typeof selectedDate.showPicker === 'function') {
+              selectedDate.showPicker();
+            } else {
+              selectedDate.focus();
+            }
+          });
+        </script>
+
+
+        </< /p>
+    </header>
+    <div id="doc"></div>
+    <section id="price">
+      <h2>5. 제작 단가 및 견적</h2>
+      <div id="pbody">단가표를 불러오는 중입니다…</div>
+      <div class="st noprint"><span id="status"></span>
+        <br />
+        <!--
+<label class="b" for="pf">standard_unit_price.md 직접 선택</label><input id="pf" type="file" accept=".md,text/markdown,text/plain" hidden></div>
+-->
+
+    </section>
+    <div id="doc2"></div>
+  </main>
+  <script>
+    const DOC1 = `## 1. 제안 개요
+영상, 이미지, 인쇄물을 한 팀이 함께 기획·제작해 채널마다 메시지와 디자인이 어긋나지 않도록 합니다.
+| 구분 | 산출물 | 활용 채널 |
+|---|---|---|
+| 영상 | 숏폼 광고, 릴스 영상 | 인스타그램 릴스, 유튜브 쇼츠, 틱톡 |
+| 이미지 | 카드뉴스, 캐러셀, 썸네일 | 인스타그램 피드, 유튜브, 블로그 |
+| 인쇄물 | 광고 포스터, 리플릿 | 매장, 행사장, 우편·배포 |
+## 2. 제작 범위 및 규격
+| 항목 | 규격 · 구성 |
+|---|---|
+| 숏폼·릴스 | 9:16, 1080×1920, 15/30초(최대 60초). 첫 3초 훅 → 핵심 메시지 → 근거 → CTA. 자막 필수, MP4 납품 |
+| 카드뉴스·캐러셀 | 1:1(1080×1080) 또는 4:5(1080×1350), 8~10장. 표지 → 문제 → 해결 → 혜택 → CTA |
+| 썸네일 | 16:9, 1280×720. 10자 안팎 제목 문구, 핵심 비주얼 1개 |
+| 포스터 | A2/A3, 300dpi, CMYK, 재단선 3mm. 헤드카피·혜택·기간·QR 포함 |
+| 리플릿 | A4 2~3단 접지, 앞뒤 구성. 제품 상세·혜택·연락처·QR 포함 |
+## 3. 제작 프로세스 및 일정 (4주 기준)
+| 주차 | 진행 내용 | 광고주 확인 |
+|---|---|---|
+| 1주차 | 킥오프, 기획안·콘티 | 콘셉트 승인 |
+| 2주차 | 촬영·소스 확보, 디자인 시안 | 시안 방향 확인 |
+| 3주차 | 편집, 카드뉴스·인쇄물 디자인 | 1차 검토 |
+| 4주차 | 수정, 최종 납품 | 최종 승인 |
+## 4. 성과 지표(KPI)
+| 콘텐츠 | 측정 지표 |
+|---|---|
+| 숏폼·릴스 | 조회수, 시청 완료율, 공유·저장 수 |
+| 카드뉴스 | 도달, 저장·공유, 링크 클릭률 |
+| 썸네일 | 노출 대비 클릭률(CTR) |
+| 포스터·리플릿 | QR 스캔 수, 문의·방문 증가 |`;
+    const DOC2 = `## 6. 권리 및 법규 준수
+- 최종 대금 지급 후 결과물의 이용권은 광고주에게 이전됩니다.
+- 음원, 폰트, 이미지는 상업적 이용이 가능한 라이선스만 사용합니다.
+- 과장·허위 표현, 업종별 규제, 광고 표기, 초상권·개인정보 동의를 제작 단계에서 점검합니다.
+## 7. 다음 단계
+1. 브리핑 미팅 일정 확정
+2. 제작 범위·수량 확정 및 견적 확인
+3. 계약 체결
+4. 킥오프 및 제작 착수
+
+문의: [담당자명] / [연락처] / [이메일]`;
+    const FALLBACK = `> 기준일: 2026-12-01 · 모든 금액은 VAT 별도, 단위는 원입니다.
+## 제작 단가
+| 항목 | 단위 | 단가(원) | 포함 내용 |
+|---|---|---|---|
+| 숏폼 영상 · 편집형 | 편 | 1,000,000 | 소스 편집, 자막, 음악 (15~30초) |
+| 숏폼 영상 · 촬영형 | 편 | 3,500,000 | 기획, 1일 촬영, 편집 |
+| 카드뉴스·캐러셀 | 세트 | 500,000 | 8~10장 |
+| 썸네일 | 종 | 100,000 | 시안 2안 |
+| 광고 포스터 | 종 | 600,000 | A2/A3 |
+| 리플릿 | 종 | 900,000 | A4 접지 |
+## 패키지 단가
+| 항목 | 단위 | 단가(원) | 포함 내용 |
+|---|---|---|---|
+| 패키지 A (스타터) | 식 | 3,900,000 | 숏폼 3편 + 카드뉴스 2세트 + 썸네일 3종 |
+| 패키지 B (통합) | 식 | 5,200,000 | 패키지 A + 포스터 1종 + 리플릿 1종 |
+## 결제 및 수정 조건
+- 착수금 50%, 잔금 50%. 수정 2회 포함.`;
+
+    const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    const num = s => parseInt(String(s).replace(/[^\d]/g, ''), 10) || 0;
+    const won = n => n.toLocaleString('ko-KR') + '원';
+
+    function md(src, calc) {
+      const L = src.split('\n'); let h = '', i = 0, hasCalc = false;
+      while (i < L.length) {
+        const l = L[i];
+        if (/^\s*\|/.test(l)) {
+          const rows = [];
+          while (i < L.length && /^\s*\|/.test(L[i])) { rows.push(L[i].trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim())); i++ }
+          const head = rows[0], body = rows.slice(2), pc = head.findIndex(c => /단가/.test(c)), q = calc && pc >= 0;
+          if (q) hasCalc = true;
+          h += '<div class="tw"><table><thead><tr>' + head.map(c => '<th>' + inl(c) + '</th>').join('') + (q ? '<th>수량</th><th>금액</th>' : '') + '</tr></thead><tbody>';
+          body.forEach(r => {
+            h += '<tr>' + r.map((c, k) => '<td' + (k === pc ? ' class="n"' : '') + '>' + (k === pc ? won(num(c)) : inl(c)) + '</td>').join('');
+            if (q) h += '<td><input type="number" min="0" value="0" data-p="' + num(r[pc]) + '" aria-label="' + esc(r[0]) + ' 수량"></td><td class="n sub">0원</td>';
+            h += '</tr>';
+          });
+          h += '</tbody></table></div>'; continue;
+        }
+        if (/^# /.test(l)) { }
+        else if (/^## /.test(l)) h += '<h3>' + inl(l.slice(3)) + '</h3>';
+        else if (/^### /.test(l)) h += '<h3>' + inl(l.slice(4)) + '</h3>';
+        else if (/^> /.test(l)) h += '<blockquote>' + inl(l.slice(2)) + '</blockquote>';
+        else if (/^- /.test(l)) { h += '<ul>'; while (i < L.length && /^- /.test(L[i])) { h += '<li>' + inl(L[i].slice(2)) + '</li>'; i++ } h += '</ul>'; continue }
+        else if (/^\d+\. /.test(l)) { h += '<ol>'; while (i < L.length && /^\d+\. /.test(L[i])) { h += '<li>' + inl(L[i].replace(/^\d+\. /, '')) + '</li>'; i++ } h += '</ol>'; continue }
+        else if (l.trim()) h += '<p>' + inl(l) + '</p>';
+        i++;
+      }
+      return h + (hasCalc ? '<div class="tot"><span>선택 항목 합계 (VAT 별도)</span><span id="sum">0원</span></div><div class="st">수량을 입력하면 합계가 자동 계산됩니다. VAT 10%는 별도 청구됩니다.</div>' : '');
+    }
+    function sections(src) {
+      return src.split(/^## /m).filter(Boolean).map(s => { const n = s.indexOf('\n'); return '<section><h2>' + inl(s.slice(0, n)) + '</h2>' + md(s.slice(n + 1)) + '</section>' }).join('');
+    }
+    function bindCalc() {
+      const ins = [...document.querySelectorAll('#pbody input[type=number]')];
+      const f = () => { let t = 0; ins.forEach(e => { const v = Math.max(0, parseInt(e.value) || 0) * Number(e.dataset.p); t += v; e.closest('tr').querySelector('.sub').textContent = won(v) }); const s = document.getElementById('sum'); if (s) s.textContent = won(t) };
+      ins.forEach(e => e.addEventListener('input', f)); f();
+    }
+    function showPrice(txt, msg) {
+      document.getElementById('pbody').innerHTML = md(txt, true);
+      document.getElementById('status').textContent = msg + ' ';
+      bindCalc();
+    }
+    document.getElementById('doc').innerHTML = sections(DOC1);
+    document.getElementById('doc2').innerHTML = sections(DOC2);
+    fetch('standard_unit_price.md?' + Date.now()).then(r => { if (!r.ok) throw 0; return r.text() })
+      .then(t => showPrice(t, 'standard_unit_price.md에서 불러온 단가입니다.'))
+      .catch(() => showPrice(FALLBACK, 'standard_unit_price.md를 자동으로 읽지 못해 기본 단가를 표시합니다. 파일을 직접 선택하거나 웹 서버로 열어 주세요.   '));
+    document.getElementById('pf').addEventListener('change', e => {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader(); r.onload = () => showPrice(r.result, f.name + ' 파일에서 불러온 단가입니다.'); r.readAsText(f, 'utf-8');
+    });
+  </script>
+
+  <div width="100%" align="center">
+    <label class="b" for="pf">미리보기</label><input id="pf" type="file" accept=".md,text/markdown,text/plain" hidden>
+  </div>
+  <br />
+  <br />
+  <br />
+</body>
+
+</html>
