@@ -224,14 +224,14 @@
 ### 14. 공식 출처 및 검증 범위
 > 2026년 11월 30일 기준. 아래 링크를 클릭하면 원문으로 이동합니다.
 
-- [피클 공식 홈페이지]([https://www.pickle.com/ko)
-- [피클 기능 도움말]([https://www.pickle.com/help/start/what-is-pickle)
-- [사용량 및 초기화 시간]([https://www.pickle.com/help/credits/usage-credits)
-- [요금제 및 주간 사용량]([https://pickle.com/help/credits/plans)
-- [초기화 티켓]([https://www.pickle.com/help/credits/reset-tickets?lang=ko)
-- [연합뉴스 | 11월 23일 상담 제한]([https://www.yna.co.kr/view/AKR20261123165600017)
-- [한국경제 | 11월 23일 전화 상담 제한]([https://www.hankyung.com/article/2026112349581)
-- [이데일리 | 11월 30일 연동 제한]([https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02784726645650968)
+- [피클 공식 홈페이지](https://www.pickle.com/ko)
+- [피클 기능 도움말](https://www.pickle.com/help/start/what-is-pickle)
+- [사용량 및 초기화 시간](https://www.pickle.com/help/credits/usage-credits)
+- [요금제 및 주간 사용량](https://pickle.com/help/credits/plans)
+- [초기화 티켓](https://www.pickle.com/help/credits/reset-tickets?lang=ko)
+- [연합뉴스 | 11월 23일 상담 제한](https://www.yna.co.kr/view/AKR20261123165600017)
+- [한국경제 | 11월 23일 전화 상담 제한](https://www.hankyung.com/article/2026112349581)
+- [이데일리 | 11월 30일 연동 제한](https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02784726645650968)
 
 
 
