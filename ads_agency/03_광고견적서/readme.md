@@ -56,5 +56,19 @@ https://github.com/JaceKim-TheAL/ai_agent/blob/main/ads_agency/03_%EA%B4%91%EA%B
 표준단가표 예시
 https://github.com/JaceKim-TheAL/ai_agent/blob/main/ads_agency/03_%EA%B4%91%EA%B3%A0%EA%B2%AC%EC%A0%81%EC%84%9C/2_standard_unit_price.md
 
+HTML 구헌을 위한 요구사항 정리
+https://github.com/JaceKim-TheAL/ai_agent/blob/main/ads_agency/03_%EA%B4%91%EA%B3%A0%EA%B2%AC%EC%A0%81%EC%84%9C/3_advertising_quotation.md
+
+여기까지 내용을 정리해서 구현시나리오를 작성해줘
+
+
+작업한 내용을 GitLab에 등록하면 동작가능코드를 작성해서 압축파일로 묶어서
+스탠드온 구글드라이브(standon.agency@gmail.com) 코딩작업 폴더안에 저장해줘
+
+노션에서 작성한 것은 내가 이이디어를 정리하는 차원에서 쓴거니깐, 
+실제 구현시 참조는 하되 노션과 연동은 없는거야. 
+
+너가 만들 파일을 GitLab에 새로운 프로젝트를 만들어  public/proposal  폴더에 올리면 제대로 동작할수 있도록 구현해줘.
+모두 완료되면 압축파일로 묶어서 스탠드온 구글드라이브(standon.agencyk@gmail.com) 코딩작업 폴더안에 저장해줘
 
 
